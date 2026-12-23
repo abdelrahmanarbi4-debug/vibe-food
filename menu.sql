@@ -1,0 +1,20 @@
+insert into docs(path,data) values
+('menu/s01','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m01.webp", "n": ["Fries omelette sandwich", "Sandwich frites omelette", "ساندويتش فريت أومليت"], "on": true, "price": 100, "prices": [100, 120]}'),
+('menu/s02','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m02.webp", "n": ["Fries omelette cheese sandwich", "Sandwich frites omelette fromage", "ساندويتش فريت أومليت بالجبن"], "on": true, "price": 150, "prices": [150, 250]}'),
+('menu/s03','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m03.webp", "n": ["Cheese sandwich", "Sandwich fromage", "ساندويتش بالجبن"], "on": true, "price": 200, "prices": [200, 250]}'),
+('menu/s04','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m04.webp", "n": ["Protein sandwich", "Sandwich protéiné", "ساندويتش بروتيني"], "on": true, "price": 150, "prices": [150, 200, 250, 300, 350, 400, 450]}'),
+('menu/s05','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m05.webp", "n": ["Special sandwich", "Sandwich spécial", "ساندويتش سبيسيال"], "on": true, "price": 200, "prices": [200, 250]}'),
+('menu/s06','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m06.webp", "n": ["Double sandwich", "Sandwich double", "ساندويتش دوبل"], "on": true, "price": 300, "prices": [300, 350]}'),
+('menu/s07','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m07.webp", "n": ["Liver sandwich", "Sandwich foie", "ساندويتش كبدة"], "on": true, "price": 250, "prices": [250, 300]}'),
+('menu/s08','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m08.webp", "n": ["Roti sandwich", "Sandwich rôti", "ساندويتش روتي"], "on": true, "price": 250, "prices": [250, 300]}'),
+('menu/s09','{"cat": "sand", "d": ["", "", ""], "f": true, "img": "food/m09.webp", "n": ["Vibe Sandwich", "Vibe Sandwich", "فايب ساندويتش"], "on": true, "price": 500}'),
+('menu/s10','{"cat": "sand", "d": ["", "", ""], "f": false, "img": "food/m10.webp", "n": ["Merguez sandwich", "Sandwich merguez", "ساندويتش مرقاز"], "on": true, "price": 250, "prices": [250, 350]}'),
+('menu/s11','{"cat": "burgers", "d": ["", "", ""], "f": false, "img": "food/m11.webp", "n": ["Chicken burger", "Burger poulet", "برغر دجاج"], "on": true, "price": 200}'),
+('menu/s12','{"cat": "burgers", "d": ["", "", ""], "f": false, "img": "food/m12.webp", "n": ["Beef burger", "Burger viande", "برغر لحم"], "on": true, "price": 250}'),
+('menu/s13','{"cat": "burgers", "d": ["", "", ""], "f": false, "img": "food/m13.webp", "n": ["Double burger", "Burger double", "برغر دوبل"], "on": true, "price": 250, "prices": [250, 350]}'),
+('menu/s14','{"cat": "burgers", "d": ["", "", ""], "f": true, "img": "food/m14.webp", "n": ["Vibe Burger", "Vibe Burger", "فايب برغر"], "on": true, "price": 380}'),
+('menu/s15','{"cat": "tacos", "d": ["", "", ""], "f": false, "img": "food/m15.webp", "n": ["Chicken tacos", "Tacos poulet", "تاكوس دجاج"], "on": true, "price": 350, "prices": [350, 400]}'),
+('menu/s16','{"cat": "tacos", "d": ["", "", ""], "f": false, "img": "food/m16.webp", "n": ["Meat tacos", "Tacos viande", "تاكوس لحم"], "on": true, "price": 350, "prices": [350, 450]}'),
+('menu/s17','{"cat": "tacos", "d": ["", "", ""], "f": true, "img": "food/m17.webp", "n": ["Mixed tacos", "Tacos mixte", "تاكوس ميكس"], "on": true, "price": 450, "prices": [450, 500]}'),
+('menu/s18','{"cat": "tacos", "d": ["", "", ""], "f": false, "img": "food/m18.webp", "n": ["Protein tacos", "Tacos protéiné", "تاكوس بروتيني"], "on": true, "price": 300, "prices": [300, 350, 400, 450, 500, 550, 600]}')
+on conflict (path) do nothing;
